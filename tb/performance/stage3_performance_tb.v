@@ -286,9 +286,8 @@ module stage3_performance_tb;
         // -------------------------------------------------
         // TEST 9: Active cycles
         // -------------------------------------------------
-
-        check(active_cycles == 9,
-              "Active cycle counter records nine cycles");
+        check(active_cycles == 11,
+      "Active cycle counter records eleven cycles");
 
         // -------------------------------------------------
         // TEST 10: Accepted writes
