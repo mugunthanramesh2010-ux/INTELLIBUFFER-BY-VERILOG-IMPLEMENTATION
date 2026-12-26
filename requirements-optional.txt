@@ -1,0 +1,6 @@
+﻿# Optional deep-learning models
+torch
+
+# Optional alternative ML tooling
+xgboost
+lightgbm
