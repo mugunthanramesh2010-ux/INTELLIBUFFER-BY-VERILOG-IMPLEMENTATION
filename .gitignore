@@ -11,3 +11,5 @@ venv/
 *.o
 *.log
 *.tmp
+/build/
+/releases/
